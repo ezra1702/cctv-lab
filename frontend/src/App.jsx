@@ -106,7 +106,7 @@ const App = () => {
           <span className="logo-icon">📹</span>
           <div className="brand-text">
             <h1>SentryEye CCTV</h1>
-            <p>Hikvision Live Stream Monitor Dashboard</p>
+            <p>RTSP & HLS Live Stream Monitor Dashboard</p>
           </div>
         </div>
 
@@ -160,7 +160,7 @@ const App = () => {
             <div className="empty-icon">🎥</div>
             <h3>No CCTV Cameras Configured</h3>
             <p>
-              To get started, add a camera config with its RTSP stream link. We have prepared a demo stream for you, but you can also configure your own Hikvision feeds.
+              To get started, add a camera config with its RTSP stream link. We have prepared a demo stream for you, but you can also configure your own RTSP/HLS feeds.
             </p>
             <button className="btn btn-primary" onClick={() => setIsModalOpen(true)}>
               Configure First Stream

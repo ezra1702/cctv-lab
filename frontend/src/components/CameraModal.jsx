@@ -66,7 +66,7 @@ const CameraModal = ({ onClose, onSave, initialCamera = null }) => {
               required
             />
             <small className="form-help-text">
-              • **RTSP (Hikvision)**: <code>rtsp://&lt;user&gt;:&lt;pass&gt;@&lt;ip&gt;:554/Streaming/Channels/101</code><br />
+              • **RTSP (IP Camera / Hikvision)**: <code>rtsp://&lt;user&gt;:&lt;pass&gt;@&lt;ip&gt;:554/Streaming/Channels/101</code><br />
               • **HLS (Public CCTV)**: <code>https://cctv.malangkota.go.id/cctv-stream/streams/101.m3u8</code> (Auto-proxied to bypass access blocks)
             </small>
           </div>

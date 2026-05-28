@@ -1,7 +1,7 @@
 {
   "name": "home-cctv-backend",
   "version": "1.0.0",
-  "description": "Backend for Hikvision CCTV web-streaming dashboard",
+  "description": "Backend for RTSP & HLS CCTV web-streaming dashboard",
   "main": "server.js",
   "type": "module",
   "scripts": {

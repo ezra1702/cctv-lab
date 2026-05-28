@@ -353,7 +353,7 @@ wss.on('connection', (ws, request, camera) => {
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, () => {
   console.log(``);
-  console.log(` Hikvision CCTV Web Streaming Server Active`);
+  console.log(` RTSP & HLS CCTV Web Streaming Server Active`);
   console.log(` HTTP API & Websocket Server listening on port ${PORT}`);
   console.log(``);
 });

@@ -1,6 +1,6 @@
-# SentryEye CCTV - Hikvision Web Streaming Dashboard
+# SentryEye CCTV - RTSP & HLS Web Streaming Dashboard
 
-A premium, modern web dashboard for monitoring CCTV cameras. It decodes RTSP streams (optimized for Hikvision and general cameras) and HLS streams. RTSP feeds are transcoded on-the-fly to MPEG1 using FFmpeg and broadcasted via WebSockets for low-latency browser rendering (using JSMpeg).
+A premium, modern web dashboard for monitoring CCTV cameras. It decodes RTSP streams (compatible with Hikvision, Dahua, and general IP cameras) and HLS streams. RTSP feeds are transcoded on-the-fly to MPEG1 using FFmpeg and broadcasted via WebSockets for low-latency browser rendering (using JSMpeg).
 
 ---
 
