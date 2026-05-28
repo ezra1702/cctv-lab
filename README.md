@@ -23,7 +23,7 @@ Before running the application, ensure you have:
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 Follow these steps to run the application locally:
 
